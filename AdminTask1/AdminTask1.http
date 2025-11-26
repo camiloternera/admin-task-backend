@@ -1,0 +1,6 @@
+@AdminTask1_HostAddress = http://localhost:5186
+
+GET {{AdminTask1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
